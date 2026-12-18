@@ -1,0 +1,6 @@
+version=1.2.4
+win=Micio-1.2.4.exe
+win_sha256=65fcca8d1ac2a36b73e7fad11a02493aad3626e96f4d1686897ceb0bfcbadc65
+mac=Micio-mac-1.2.4.zip
+mac_sha256=c984629015cb90e6f9f466d7a97d3a9353ecf7cc8d2b76541d77aa13022465d6
+notes=Il siamese si scurisce con l'età, le palline dell'albero cadono anche sul Mac e col mouse dondolano finché cadono
